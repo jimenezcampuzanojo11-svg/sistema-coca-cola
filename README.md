@@ -37,3 +37,4 @@ y ejecutarlo directamente en tu computadora (requiere tener instalado Java Runti
     Programas iniciales, algoritmos y fundamentos de consola en Java.
 *   ☕ [Java Swing Prácticas](https://github.com/jimenezcampuzanojo11-svg/java-swing-practicas):
     Colección de 17 ejercicios interactivos diseñados completamente mediante código puro.
+*   🌐 [Prácticas de HTML y CSS](https://github.com/jimenezcampuzanojo11-svg/html-css-practicas): Colección de 19 ejercicios     de maquetación y diseño web en HTML5 y CSS3 desarrollados en IntelliJ IDEA.
